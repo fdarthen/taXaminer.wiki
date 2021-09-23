@@ -1,5 +1,6 @@
 - [Home](https://github.com/fdhubert/MILTS/wiki/)
 - [Installation](https://github.com/fdhubert/MILTS/wiki/Installation)
 - [How to start](https://github.com/fdhubert/MILTS/wiki/How-to-start)
+- [Input data](https://github.com/fdhubert/MILTS/wiki/Input-data)
 - [Configuration parameters](https://github.com/fdhubert/MILTS/wiki/Configuration-parameters)
 - [FAQ](https://github.com/fdhubert/MILTS/wiki/FAQ)
