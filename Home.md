@@ -1,4 +1,4 @@
-# Commands overview
+### Commands overview
 ```bash
 # clone the repository
 git clone https://github.com/fdhubert/MILTS.git
