@@ -31,7 +31,7 @@ See the MILTS project page in the Dokuwiki for the location of the current, pre-
 
 ## Dependencies
 
-Detailed list of dependencies that will be installed with the above mentioned setup scripts
+Detailed list of dependencies that will be installed with the above mentioned setup scripts:
 
 * operating system: Unix-based
 * Python (version 3.6.1 or higher)
