@@ -71,8 +71,8 @@
   - “default” → clustering reports for 2, 3 and 4 groups
   - “BIC” → optimal number of clusters based on Bayesian Information Criterion will be automatically chosen
   - “k” → custom number of clusters, i.e. k cluster
-- `perform_dbscan 	number of clusters to generate with DBSCAN clustering 
-- `dbscan_groups`	number of clusters to generate with DBSCAN clustering
+- `perform_dbscan: TRUE/FALSE` 	perform DBSCAN clustering 
+- `dbscan_groups: "default"/"custom"`	number of clusters to generate with DBSCAN clustering
   - “default” → six runs of DBSCAN with different parameter combinations of epsilon and minimum number of points
   -  “custom” → customize epsilon and minimum number of points; specify 'custom_eps' and 'custom_minPts', e.g. 
 - `custom_eps` 	custom value for epsilon in DBSCAN clustering 
