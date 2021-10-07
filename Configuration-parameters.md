@@ -10,29 +10,34 @@
 - `compute_coverage: TRUE/FALSE` 	compute the per base coverage file ('pbc_paths') based on the files provided in 'reads' or 'bam'
 - `pbc_paths` 	comma-separated list of paths to files specifying the coverage per base (PBC files)
   - either file(s) exist(s) or can one by one be generated within the pipeline (set 'compute_pbc' to “TRUE”, first path in the list will be used as output path)
-  - example: “./example/test.pbc.txt”,“./example/test.pbc_2.txt”
 - `bam`	path to BAM file
 - `reads`	path to read file(s) in FASTA format
-  - paired reads: state paths as comma-separated list
-- `insert_size`	 average insert size for paired reads (200bp radius will be searched; default will work for standard Illumina protcols)
+  - paired-end reads: state paths as comma-separated list
+- `insert_size`	 average insert size for paired-end reads (200bp radius will be searched; default will work for standard Illumina protocols)
 
 ## Taxonomic assignment options
 - `compute_tax_assignment: TRUE/FALSE` 	run sequence similarity search for protein products of genes with Diamond
-- `extract_proteins: TRUE/FALSE` 	automatic generation of 'proteins_path' file based on genomic FASTA and GFF
+- `extract_proteins: TRUE/FALSE` 	automatic generation of protein FASTA file based on genomic FASTA and GFF; saved to 'proteins_path'
 - `proteins_path` 	path to FASTA file containing the protein sequences
   - either  file exists or can be generated within the pipeline (set 'extract_proteins' to “TRUE”)
-- `tax_assignment_path` 	TODO
-- `database_path` 	path to the diamond-formatted NCBI NR protein database (set this up according to the instructions in Installation)
+- `tax_assignment_path` 	hit file of sequence similarity search in database
+- `database_path` 	path to diamond-formatted NCBI NR protein database (set this up according to the instructions in [Installation](https://github.com/fdhubert/MILTS/wiki/Installation))
 - `taxon_exclude: TRUE/FALSE`	allow self-hits in similarity search (query taxon is either in- or excluded)
-- `assignment_mode`	TODO
-- `quick_mode_search_rank`	TODO
-- `quick_mode_match_rank`	TODO
+- `assignment_mode`	mode in which to perform similarity search
+  - "exhaustive": default mode
+  - "quick": mode to speed up similarity search [TODO: details (page) on this topic]
+- `quick_mode_search_rank`	rank at which to create the subset of the database
+- `quick_mode_match_rank`	rank which taxonomic assignment of genes has to reach to be accepted in first search
 
 ## Plot output options
 - `update_plots: TRUE/FALSE` 	update plots only 
-- `num_groups_plot` 	number of distinct taxonomic groups to display in the plots
-  - TODO
+- `num_groups_plot: x/"all"` 	number of distinct taxonomic groups to display in the plots
+  - "all": every taxonomic assignment is displayed
+  - x: TODO
 - `merging_labels` 	TODO
+  - NCBI IDs
+  - rank
+  - rank-all
 - `output_pdf: TRUE/FALSE`	save plots in PDF format
 - `output_png: TRUE/FALSE` 	save plots in PNG format
 
