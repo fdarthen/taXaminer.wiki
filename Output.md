@@ -5,9 +5,15 @@
 NaN (= missing) values are imputed with the mean of the respective variable
 
 # taxonomic_assignment
-- `2D_plot_X_Y.png|.pdf` 	Dot plot of genes according to the new PCA coordinates with color indicating their taxonomic assignment. Genes which taxon hit is in the <plot_grouping_rank> are merged into one group. Additionally, only the <num_groups_plot> most often occuring taxonomic assignments are plotted individually, all others are merged into the group 'Otherwise assigned'.
-- `density_x|y|z.png|.pdf` 	Shows the density in the dot plot of axis x, y and z. Grouping is similar to the one in 2D_plot*. Note: the density of a single dot can’t be computed. Thus, groups of single genes can not be displayed in the 1D density plots
-- `3D_plot.html` 	Interactive 3D version of dot_plot. With single-clicks on labels you can hide individual groups. Double-clicks hide every group except for the one that was clicked. Hovering over data points shows additional information. The subdirectory “3D_plot_files” holds additional files for this plot (important when working with MobaXterm for example)
+The label in the plots, which represents the query species, is automatically determined and always colored in a dark grey
+- `3D_plot.html` 	Interactive 3D scatterplot to examine genes and their taxonomic assignments
+  - with single-clicks on labels you can hide individual groups
+  - double-clicks hide every group except for the one that was clicked
+  - hovering over data points shows additional information
+  - the subdirectory “3D_plot_files” holds additional files for this plot and is required to display the plot (important when working with MobaXterm for example) \
+- `density_x|y|z.png|.pdf` 	Shows the density in the dot plot of axis x, y and z. 
+  - Note: the density of a single dot can’t be computed. Thus, groups of single genes can not be displayed in the 1D density plots
+- `density_2d.png|.pdf` 	Like 2D scatterplot, but taxonomic group of query species is represented as 2d density 
 - `gene_table_taxon_assignment.csv` 	raw_gene_table with PCA coordinates for each gene and their taxonomic assignment appended 
 
 # PCA_and_clustering
@@ -23,16 +29,15 @@ NaN (= missing) values are imputed with the mean of the respective variable
 - `parallel_analysis.png|.pdf` 	Only available if parallel analysis was performed on the principal components. Results of Horn’s parallel analysis: plotting random eigenvalues for the given number of PCs, adjusted and unadjusted eigenvalues, indicating which one were retained for the subsequent PCA
 ## Clustering
 
-In addition to the PCA results, the script will output one directory for each clustering approach. This means that, besides PCA_results, the script may output the directories
+In addition to the PCA results, the script will output one directory for each clustering approach:
 
     DBSCAN_clustering
     hierarchical_clustering
     k-means_clustering
     model-based_clustering
 
-By default, each clustering algorithm (except for DBSCAN) is run a few times with different parameters. For each of these runs, the following files will be output:
+For each of these runs, the following files will be output:
+- `*.png|pdf` Genes plotted in the new coordinate system defined by the first two principal components. Colours indicating to which cluster the genes are assigned.
+- `*.MILTS.csv` A table holding, for each gene, the raw_gene_table variables, together with additional columns, providing its new coordinates and another column, holding its cluster assignment. This is the MILTS report that should be provided with each annotated assembly.
 
-`*.png|pdf` Genes plotted in the new coordinate system defined by the first two principal components. Colours indicating to which cluster the genes are assigned.
-`*.MILTS.csv` A table holding, for each gene, the raw_gene_table variables, together with a 34th and 35th column, providing its new coordinates and a 36th column, holding its cluster assignment. This is the MILTS report that should be provided with each annotated assembly.
-
-The directory genes_by_cluster will, for each run, hold as many files as there are clusters. Each file lists the names of all genes that have been assigned to this cluster. There is an option to incorporate <clustering>.milts.csv into the original GFF file to create annotations.with_milts.<my_clustering>.gff which holds both annotation data and the MILTS report (see sections Additional Scripts).
+The directory genes_by_cluster will, for each run, hold as many files as there are clusters. Each file lists the names of all genes that have been assigned to this cluster. There is an option to incorporate <clustering>.milts.csv into the original GFF file to create annotations.with_milts. \<my_clustering\>.gff which holds both annotation data and the MILTS report (see sections Additional Scripts).
