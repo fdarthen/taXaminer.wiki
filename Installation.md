@@ -10,7 +10,7 @@ The script also sets MILTS.sh as executable and downloads taxonomy information f
 
 ### non-anaconda
 
-The script 'setup.sh' installs Python and R packages into their respective default installation (see Dependencies for details on version requirements). Additional tools will be installed into the directory 'path/to/MILTS/tools/'. Run script with:
+The script 'setup.sh' installs Python and R packages into their respective default installation (see [Dependencies](https://github.com/fdhubert/MILTS/wiki/Installation#dependencies) for details on version requirements). Additional tools will be installed into the directory 'path/to/MILTS/tools/'. Run script with:
 
 ```
 . ./setup.sh
@@ -20,13 +20,13 @@ The script also sets MILTS.sh as executable and downloads taxonomy information f
 
 ## Database
 
-The script 'setup_db.sh' downloads all required files to create a Diamond formatted version of the NCBI non-redundant DB and creates it in the working directory. Run the script with:
+The script 'setup_db.sh' downloads all required files to create a Diamond formatted version of the NCBI non-redundant protein database and creates it in the working directory. Run the script with:
 
 ```
 . ./setup_db.sh
 ```
 
-See the MILTS project page in the Dokuwiki for the location of the current, pre-formatted version of the NCBI-nr protein database
+See the MILTS project page in the Dokuwiki for the location of the current, pre-formatted version of the NCBI-nr protein DB
 
 
 ## Dependencies
