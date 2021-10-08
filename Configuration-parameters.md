@@ -39,8 +39,8 @@
   - "all" → every taxonomic assignment is displayed
 - `merging_labels: <NCBI IDs>/<rank>/<rank>-all` 	merging of taxonomic assignments can be manually influenced
   - NCBI IDs → comma-separated list of NCBI taxon IDs; taxonomic assignments are merged at each of these IDs (please make sure the IDs are not within the same lineage)
-  - <rank> → a taxonomic rank; taxon to merge taxonomic assignments at will be inferred from rank for the query species
-  - <rank>-all → a taxonomic rank with suffix '-all'; all taxonomic assignments will be generalized to this rank
+  - \<rank\> → a taxonomic rank; taxon to merge taxonomic assignments at will be inferred from rank for the query species
+  - \<rank\>-all → a taxonomic rank with suffix '-all'; all taxonomic assignments will be generalized to this rank
 - `output_pdf: TRUE/FALSE`	save plots in PDF format
 - `output_png: TRUE/FALSE` 	save plots in PNG format
 
@@ -50,7 +50,7 @@
   - "default" → information about genes and proteins is retrieved from all gene, mRNA and CDS features
   - "maker" → source type "maker" is used
   - "augustus_masked" →  source type "augustus_masked" is used
-  - <path> → create own rule on how to parse gene and protein information from GFF and match gene ID and FASTA header; see [Additional information](https://github.com/fdhubert/MILTS/wiki/Additional-information#gff-source) for details 
+  - \<path\> → create own rule on how to parse gene and protein information from GFF and match gene ID and FASTA header; see [Additional information](https://github.com/fdhubert/MILTS/wiki/Additional-information#gff-source) for details 
 
 ## PCA options
 - `input_variables` 	variables to be used for the PCA
