@@ -35,7 +35,7 @@ Detailed list of dependencies that will be installed with the above mentioned se
 
 * operating system: Unix-based
 * Python (version 3.6.1 or higher)
-   * packages: sys, numpy, scipy, itertools, Bio.Seq, yaml, taxopy
+   * packages: sys, numpy, scipy, itertools, Bio.Seq, yaml, taxopy (v0.8.0)
 * R (version 4.0.1 or higher)
    * packages: factoextra, stats, data.table, ggplot2, plotly (v4.9.2.1), htmlwidgets (v1.5.2), paran, mclust, dbscan, yaml, Biostrings
 * Diamond
