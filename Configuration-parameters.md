@@ -18,6 +18,7 @@
 ## Taxonomic assignment options
 - `compute_tax_assignment: TRUE/FALSE` 	run sequence similarity search with longest representative protein of genes with Diamond
 - `extract_proteins: TRUE/FALSE` 	automatic generation of protein FASTA file based on genomic FASTA and GFF; saved to 'proteins_path'
+  - currently only possible with default GFF gene and CDS features!
 - `proteins_path` 	path to FASTA file containing the protein sequences
   - either  file exists or can be generated within the pipeline (set 'extract_proteins' to "TRUE")
 - `tax_assignment_path` 	hit file of sequence similarity search in database
