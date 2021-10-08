@@ -10,9 +10,9 @@
     - per base coverage (PBC) file: tab-separated file with 3 columns (scaffold name, base number and coverage at given position) \
       multiple PBC files are possible
     - mapping file (BAM format): sorted and indexed \
-    the bedtools command 'genomecov' with option -d can be used to generate the PBC based on a BAM file or use ./additional_scripts/compute_pbc.sh (see Additional information [TODO])    
+    the bedtools command 'genomecov' with option -d can be used to generate the PBC based on a BAM file or use ./additional_scripts/compute_pbc.sh   
     - raw read FASTA files: forward and backward or unpaired raw read files \
-    a pipeline to generate the PBC file from the unmapped read files is provided with ./additional_scripts/compute_pbc.sh (see section Additional Information [TODO]) \\
+    a pipeline to generate the PBC file from the unmapped read files is provided with ./additional_scripts/compute_pbc.sh \
     you can also choose to automatically compute the PBC when running MILTS         
 - config file
   - YAML format
