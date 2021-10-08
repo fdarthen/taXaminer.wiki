@@ -4,4 +4,3 @@
 - [Input data](https://github.com/fdhubert/MILTS/wiki/Input-data)
 - [Configuration parameters](https://github.com/fdhubert/MILTS/wiki/Configuration-parameters)
   - [Additional information](https://github.com/fdhubert/MILTS/wiki/Additional-information)
-- [FAQ](https://github.com/fdhubert/MILTS/wiki/FAQ)
