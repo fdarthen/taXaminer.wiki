@@ -13,7 +13,7 @@
 - `bam`	path to BAM file
 - `reads`	path to read file(s) in FASTA format
   - paired-end reads → state paths as comma-separated list
-- `insert_size`	 average insert size for paired-end reads (200bp radius will be searched; default will work for standard Illumina protocols)
+- `insert_size`	 average insert size for paired-end reads (200bp radius will be searched; default [don't state anything] will work for standard Illumina protocols)
 
 ## Taxonomic assignment options
 - `compute_tax_assignment: TRUE/FALSE` 	run sequence similarity search with longest representative protein of genes with Diamond
@@ -35,7 +35,7 @@
 ## Plot output options
 - `update_plots: TRUE/FALSE` 	update plots only 
 - `num_groups_plot: x/"all"` 	number of distinct taxonomic groups to display in the plots
-  - x → only x labels are displayed; taxonomic assignments are iteratively merged at higher ranks until number is exhausted
+  - x → only x labels are displayed; taxonomic assignments are iteratively merged to higher ranks until number is exhausted
   - "all" → every taxonomic assignment is displayed
 - `merging_labels: <NCBI IDs>/<rank>/<rank>-all` 	merging of taxonomic assignments can be manually influenced
   - NCBI IDs → comma-separated list of NCBI taxon IDs; taxonomic assignments are merged at each of these IDs (please make sure the IDs are not within the same lineage)
@@ -46,7 +46,7 @@
 
 ## Gene info options
 - `include_pseudogenes: TRUE/FALSE` 	include pseudogenes in the analysis
-- `gff_source: "default"/"maker"/"augustus_masked"/<path>` 	 pick  the source where gene and protein information will be picked from in the GFF; underlying is the information on how to match the FASTA headers of the proteins to the gene IDs
+- `gff_source: "default"/"maker"/"augustus_masked"/<path>` 	 select the source where gene and protein information will be picked from in the GFF; underlying is the information on how to match the FASTA headers of the proteins to the gene IDs
   - "default" → information about genes and proteins is retrieved from all gene, mRNA and CDS features
   - "maker" → source type "maker" is used
   - "augustus_masked" →  source type "augustus_masked" is used
