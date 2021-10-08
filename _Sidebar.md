@@ -5,3 +5,4 @@
 - [Configuration parameters](https://github.com/fdhubert/MILTS/wiki/Configuration-parameters)
   - [Additional information](https://github.com/fdhubert/MILTS/wiki/Additional-information)
 - [Output](https://github.com/fdhubert/MILTS/wiki/Output)
+- [FAQ](https://github.com/fdhubert/MILTS/wiki/FAQ)
