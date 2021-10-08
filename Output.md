@@ -10,11 +10,12 @@ The label in the plots, which represents the query species, is automatically det
   - with single-clicks on labels you can hide individual groups
   - double-clicks hide every group except for the one that was clicked
   - hovering over data points shows additional information
-  - the subdirectory “3D_plot_files” holds additional files for this plot and is required to display the plot (important when working with MobaXterm for example) \
+  - the subdirectory “3D_plot_files” holds additional files for this plot and is required to display the plot (important when working with MobaXterm for example) 
 - `density_x|y|z.png|.pdf` 	Shows the density in the dot plot of axis x, y and z. 
   - Note: the density of a single dot can’t be computed. Thus, groups of single genes can not be displayed in the 1D density plots
 - `density_2d.png|.pdf` 	Like 2D scatterplot, but taxonomic group of query species is represented as 2d density 
-- `gene_table_taxon_assignment.csv` 	raw_gene_table with PCA coordinates for each gene and their taxonomic assignment appended 
+- `gene_table_taxon_assignment.csv` 	raw_gene_table with PCA coordinates for each gene and their taxonomic assignment appended
+  - this is a tabular representation of all information that is displayed in the 3D plot
 
 # PCA_and_clustering
 - `variables_excluded_from_PCA_and_clustering.txt` 	Lists all variables that were excluded from PCS analysis due to containing more than 30% NaN values
