@@ -45,11 +45,11 @@
 
 ## Gene info options
 - `include_pseudogenes: TRUE/FALSE` 	include pseudogenes in the analysis
-- `gff_source: "default"/"maker"/"augustus_masked"/<path>` 	 pick  the source where gene and protein information will be picked from in the GFF
+- `gff_source: "default"/"maker"/"augustus_masked"/<path>` 	 pick  the source where gene and protein information will be picked from in the GFF; underlying is the information on how to match the FASTA headers of the proteins to the gene IDs
   - "default" → information about genes and proteins is retrieved from all gene, mRNA and CDS features
   - "maker" → source type "maker" is used
   - "augustus_masked" →  source type "augustus_masked" is used
-  - <path> → create own rule on how to parse gene and protein information from GFF; see [TODO: this page] for more information
+  - <path> → create own rule on how to parse gene and protein information from GFF and match gene ID and FASTA header; see [TODO: this page] for details 
 
 ## PCA options
 - `input_variables` 	variables to be used for the PCA
