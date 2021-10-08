@@ -59,3 +59,14 @@ The following variables are computed for each gene and any combination of these 
   - `g_gcdev_c`	extent to which 'g_gc_cont' deviates from the mean gene GC content,  in units of GC SD over the set of genes on the corresponding contig 
   - `g_gcdev_o`	extent to which 'g_gc_cont' deviates from the mean GC content in overall gene set, in units of GC SD over the complete set of genes in this assembly 
 
+## Computing the PBC file
+If you want to include coverage information from multiple read sets, you may want to use the script found under './additional_scripts/compute_pbc.sh' to prepare the data as PBC file beforehand. Use it as follows:
+1. Prepare a config file (in yaml, just like the one for MILTS) holding the parameters:
+  - 'pbc_paths'
+  - 'fasta_path'
+  - 'bam' or 'reads'
+  - 'output_path' (only required when providing reads; directory is created to store mapping files)
+2. Start script by calling 
+```
+. ./compute_pbc.sh path/to/config_file.yml
+```
