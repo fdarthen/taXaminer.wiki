@@ -1,13 +1,14 @@
-## Input and output options
+## Minimal required information
 
 - `fasta_path` 	path to genomic FASTA file  
 - `gff_path` 	path to GFF file
 - `output_path` 	path to output directory
 - `taxon_id` 	NCBI taxonomy ID of the query species
+- `database_path` 	path to diamond-formatted NCBI NR protein database (set this up according to the instructions in [Installation](https://github.com/fdhubert/MILTS/wiki/Installation))
 
 ## Coverage options
-- `include_coverage: TRUE/FALSE` 	include coverage information in the analysis
-- `compute_coverage: TRUE/FALSE` 	compute the per base coverage file ('pbc_paths') based on the files provided in 'reads' or 'bam'
+- `include_coverage: TRUE/FALSE` 	include coverage information in the analysis or not
+- `compute_coverage: TRUE/FALSE` 	compute per base coverage file ('pbc_paths') based on the files provided in 'reads' or 'bam'
 - `pbc_paths` 	comma-separated list of paths to files specifying the coverage per base (PBC files)
   - either file(s) exist(s) or can one by one be generated within the pipeline (set 'compute_pbc' to "TRUE", first path in the list will be used as output path)
 - `bam`	path to BAM file
@@ -22,7 +23,6 @@
 - `proteins_path` 	path to FASTA file containing the protein sequences
   - either  file exists or can be generated within the pipeline (set 'extract_proteins' to "TRUE")
 - `tax_assignment_path` 	hit file of sequence similarity search in database
-- `database_path` 	path to diamond-formatted NCBI NR protein database (set this up according to the instructions in [Installation](https://github.com/fdhubert/MILTS/wiki/Installation))
 - `taxon_exclude: TRUE/FALSE`	allow self-hits in similarity search (query taxon is either in- or excluded)
 - `assignment_mode: "exhaustive"/"quick"`	mode in which to perform similarity search
   - "exhaustive" → default mode
