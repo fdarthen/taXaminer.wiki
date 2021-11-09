@@ -1,19 +1,3 @@
-## GFF source
-The following information is needed in the file containing the rule on how to parse gene and protein information from GFF file:
-- source: 'source' tag in GFF to consider (2nd field)
-- gene_tag: tag with which to identify genes (3rd field)
-- fasta_header_type: type of feature where to find the header of the proteins in the FASTA in (3rd field)
-- fasta_header_attr: attribute which corresponds to FASTA header of proteins
-- gene_connection: how connection between gene and FASTA header can be drawn; available options are:
-  - inline: gene ID can be found in same feature as the FASTA header -> fill in 'gene_attr'
-  - parent/child: connection can be drawn via Parent attribute or alike -> fill in 'parent_child_types' and 'parent_child_attr'
-- gene_attr: in which attribute in the line of 'fasta_header_type' can the gene ID be found (gene ID = attribute 'ID' in lines with 'gene_tag')
-- parent_child_types: which features to parse for the parent/child connection
-- parent_child_attr: which attribute is the 'child attribute' and which is the 'parent attribute' 
-  - state as dictionary like this: {parent: Parent, child: ID}
-
-File setup: information each line by line, identifier and information separated by ':'
-
 ## PCA variables
 The following variables are computed for each gene and any combination of these can be used in the PCA:
 ### Contig related
@@ -59,15 +43,18 @@ The following variables are computed for each gene and any combination of these 
   - `g_gcdev_c`	extent to which 'g_gc_cont' deviates from the mean gene GC content,  in units of GC SD over the set of genes on the corresponding contig 
   - `g_gcdev_o`	extent to which 'g_gc_cont' deviates from the mean GC content in overall gene set, in units of GC SD over the complete set of genes in this assembly 
 
-## Computing the PBC file
-In a single MILTS run, only one transformation from raw coverage information to PBC file can be performed. If you want to include coverage information from multiple read sets, you may want to use the script found under './additional_scripts/compute_pbc.sh' to prepare the data as PBC file beforehand. Use it as follows:
-1. Prepare a config file (in yaml, just like the one for MILTS) holding the parameters:
-  - 'pbc_paths'
-  - 'fasta_path'
-  - 'bam' or 'reads'
-  - 'output_path' (only required when providing reads; directory is created to store mapping files)
-2. Start script by calling 
-```
-. ./compute_pbc.sh path/to/config_file.yml
-```
-The PBC files can now be handed to MILTS as list of paths in the config parameter 'pbc_paths'
+## GFF source
+The following information is needed in the file containing the rule on how to parse gene and protein information from GFF file:
+- source: 'source' tag in GFF to consider (2nd field)
+- gene_tag: tag with which to identify genes (3rd field)
+- fasta_header_type: type of feature where to find the header of the proteins in the FASTA in (3rd field)
+- fasta_header_attr: attribute which corresponds to FASTA header of proteins
+- gene_connection: how connection between gene and FASTA header can be drawn; available options are:
+  - inline: gene ID can be found in same feature as the FASTA header -> fill in 'gene_attr'
+  - parent/child: connection can be drawn via Parent attribute or alike -> fill in 'parent_child_types' and 'parent_child_attr'
+- gene_attr: in which attribute in the line of 'fasta_header_type' can the gene ID be found (gene ID = attribute 'ID' in lines with 'gene_tag')
+- parent_child_types: which features to parse for the parent/child connection
+- parent_child_attr: which attribute is the 'child attribute' and which is the 'parent attribute' 
+  - state as dictionary like this: {parent: Parent, child: ID}
+
+File setup: information each line by line, identifier and information separated by ':'
