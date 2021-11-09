@@ -75,7 +75,6 @@
   - "maker" → source type "maker" is used
   - "augustus_masked" →  source type "augustus_masked" is used
   - \<path\> → create own rule on how to parse gene and protein information from GFF and match gene ID and FASTA header; see [Additional information](https://github.com/fdhubert/MILTS/wiki/Additional-information#gff-source) for details 
-  - default: 'default'
 
 ## PCA options
 - `input_variables` 	variables to be used for the PCA
@@ -99,15 +98,18 @@
   - "default" → clustering reports for k = 2, 3 and 4
   - k → custom number of clusters, i.e. k cluster
 - `perform_hclust: TRUE/FALSE` 	perform hierarchical clustering
+  - default: FALSE
 - `hclust_k: k/"default"` 	number of clusters to generate with hierarchical clustering 
   - "default" → clustering reports for 2, 3 and 4 groups
   - k → custom number of clusters, i.e. k cluster
 - `perform_mclust: TRUE/FALSE` 	perform model-based clustering
+  - default: FALSE
 - `mclust_k: k/"default"/"BIC"` 	number of clusters to generate with model-based clustering 
   - "default" → clustering reports for 2, 3 and 4 groups
   - "BIC" → optimal number of clusters based on Bayesian Information Criterion will be automatically chosen
   - k → custom number of clusters, i.e. k cluster
-- `perform_dbscan: TRUE/FALSE` 	perform DBSCAN clustering 
+- `perform_dbscan: TRUE/FALSE` 	perform DBSCAN clustering
+  - default: FALSE
 - `dbscan_groups: "default"/"custom"`	number of clusters to generate with DBSCAN clustering
   - "default" → six runs of DBSCAN with different parameter combinations of epsilon and minimum number of points
   -  "custom" → customize epsilon and minimum number of points; specify 'custom_eps' and 'custom_minPts', e.g. 
