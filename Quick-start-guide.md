@@ -12,8 +12,6 @@ To setup the config file follow these steps:
    2. BAM available -> state path in 'bam_path'
    3. PBC available -> state path in 'pbc_path'  
  When using multiple coverage sets, number the parameter names by appending the suffix '\__X_' (e.g. 'bam_path_1')
-4. Specifiy whether the query species should be excluded from taxonomic assignment or not in 'taxon_exclude'
-5. The rest of the parameters you can leave as is. 
 
 The basic parameters are now set and you are good to start MILTS. Start run with
 ```
