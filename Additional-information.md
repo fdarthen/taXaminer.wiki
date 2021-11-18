@@ -1,4 +1,4 @@
-## PCA variables
+## Gene descriptors and PCA variables
 The following variables are computed for each gene and any combination of these can be used in the PCA:
 ### Contig related
 `c_name`	name of the contig the given gene is located on
