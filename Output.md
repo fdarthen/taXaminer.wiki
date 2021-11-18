@@ -16,6 +16,7 @@ The label in the plots, which represents the query species, is automatically det
 - `density_2d.png|.pdf` 	Like 2D scatterplot, but taxonomic group of query species is represented as 2d density 
 - `gene_table_taxon_assignment.csv` 	raw_gene_table with PCA coordinates for each gene and their taxonomic assignment appended
   - this is a tabular representation of all information that is displayed in the 3D plot
+  - see [Additional information](https://github.com/fdhubert/MILTS/wiki/Additional-information#pca-variables) for details on the contained information
 
 # PCA_and_clustering
 - `variables_excluded_from_PCA_and_clustering.txt` 	Lists all variables that were excluded from PCS analysis due to containing more than 30% NaN values
