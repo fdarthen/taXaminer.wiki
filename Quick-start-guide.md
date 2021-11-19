@@ -1,22 +1,36 @@
-Before starting, make sure to have MILTS installed and the database set up as described in chapter [Installation](https://github.com/fdhubert/MILTS/wiki/Installation).
+## Installation
 
-MILTS handles user input via a config file. If you have your parameters set, you can run MILTS with
+1. Clone the repository
 ```
-./MILTS.sh path/to/config.yml
+git clone https://github.com/fdhubert/MILTS.git
 ```
-To setup the config file follow these steps:
-1. In your cloned MILTS directory you can find the default config file 'config.yml'. Make a copy of the file to a location of your choice to edit it.
-2. The minimum data you need to run MILTS is the FASTA file of the assembly and the annotation in GFF3 format. Change the paths accordingly in the section 'Input and output options' and specifiy the output directory as well. Also state the NCBI taxon ID of the species you are examining and the path to the database for the taxonomic assignment at 'database_path'
-3. To include coverage information, you need to provide at least one of read files, mapped reads in BAM format or a PBC (per base coverage) file 
-   1. reads available -> state paths in 'read_paths' (if reads are paired end state as comma-separated list in brackets and set 'insert_size' as well)
-   2. BAM available -> state path in 'bam_path'
-   3. PBC available -> state path in 'pbc_path'  
- When using multiple coverage sets, number the parameter names by appending the suffix '\__X_' (e.g. 'bam_path_1')
+2. Go to the MILTS directory and setup the conda environment 'milts' 
+```
+./setup_conda.sh
+```
+## Running the analysis
+1. Make a copy of the default config file 'config.yml' from the MILTS directory
+2. Adjust the following parameters to your data:
+```
+fasta_path: "path/to/assembly.fasta" # path to assembly FASTA
+gff_path: "path/to/assembly.gff" # path to GFF
+output_path: "path/to/output_directory/" # directory to save results to
+taxon_id: "<NCBI taxon ID>" # NCBI Taxon ID of query species
+database_path: "path/to/database.dmnd" # path to database for protein alignment
+```
+3. To include coverage information, add paths for one of the following parameters:
+```
+pbc_path_1: "path/to/pbc.txt" # path to PBC file; omit to use default location in output directory
+bam_path_1: "path/to/mapping.bam" # path to BAM; file; omit to use default location in output directory
+read_paths_1: ["path/to/read_file_1.fa","path/to/read_file_2.fa"] # path to read file(s)
+```
 
-The basic parameters are now set and you are good to start MILTS. Start run with
+
+* Note: When using multiple coverage sets, duplicate the parameter you need and increase the number in the suffix
+* Adjust the parameter `insert_size_X` if this size varies from the standard Illumina value for your paired end reads  
+4. Run MILTS on slurm using your config file
 ```
-./MILTS.sh path/to/config.yml
+sbatch path/to/MILTS.slurm path/to/config.yml
 ```
-Note: as MILTS runs sequence alignment with Diamond there are quite some resources required, so it is advisable to run it on a cluster.
 
 For details on additional options see [Configuration parameters](https://github.com/fdhubert/MILTS/wiki/Configuration-parameters). 
