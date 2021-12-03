@@ -20,7 +20,7 @@
   - default: 'output_path/mapping_sorted_X.bam'
 - `read_paths_X`	path to read file(s) in FASTA format for coverage set X
   - paired-end reads → state paths as comma-separated list in squared brackets
-- `insert_size`	 average insert size for paired-end reads (200bp radius will be searched)
+- `insert_size_X`	 average insert size for paired-end reads (200bp radius will be searched)
   - default: 200bp
 
 ## Taxonomic assignment options
@@ -39,14 +39,17 @@
   - default: 'output_path/taxonomic_hits.txt' / ['output_path/taxonomic_hits_1.txt', 'output_path/taxonomic_hits_2.txt']
 - `taxon_exclude: TRUE/FALSE`	allow self-hits in similarity search (query taxon is either in- or excluded)
   - default: TRUE
+- `exclusion_rank: <rank>` taxonomic rank at which hits are excluded in taxonomic assignment (based on the query species)
+  - taxa which are in the same \<exclusion_rank\> as the query species are discarded from taxonomic assignment
+  - default: 'species'
 - `assignment_mode: "exhaustive"/"quick"`	mode in which to perform similarity search
   - "exhaustive" → default mode
   - "quick" → speed up of similarity search - genes with origin most likely in query species are identified by doing an inital search in small subset of database, other genes are then forwarded to search in whole database
   - default: 'exhaustive'
-- `quick_mode_search_rank`	rank at which to create the subset of the database for inital filtering search 
+- `quick_mode_search_rank`	taxonomic rank at which to create the subset of the database for inital filtering search 
   - can be either taxonomic rank like phylum or order and is then based on query species or can be NCBI taxon ID
   - default: 'kingdom'
-- `quick_mode_match_rank`	rank which taxonomic assignment of genes has to reach to be accepted in first search, i.e. be identified as belonging to the query species
+- `quick_mode_match_rank`	taxonomic rank which taxonomic assignment of genes has to reach to be accepted in first search, i.e. be identified as belonging to the query species
   - can be either taxonomic rank like phylum or order and is then based on query species or can be NCBI taxon ID
   - default: 'order'
 
