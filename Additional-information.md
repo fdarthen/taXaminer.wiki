@@ -43,6 +43,18 @@ The following variables are computed for each gene and the results are written t
   - `g_gcdev_c`	extent to which 'g_gc_cont' deviates from the mean gene GC content,  in units of GC SD over the set of genes on the corresponding contig 
   - `g_gcdev_o`	extent to which 'g_gc_cont' deviates from the mean GC content in overall gene set, in units of GC SD over the complete set of genes in this assembly 
 
+### Taxonomic assignment information
+- `protID`	protein ID / header in FASTA file that was matched to gene ID and corresponding sequence is used for taxonomic assignment
+- `lcaID`	NCBI taxon ID of LCA of hits in 10% score range of best hit
+- `lca`	name of taxon corresponding to 'lcaID'
+- `best_hitID`	NCBI taxon ID of best hit
+- `best_hit`	name of taxon corresponding to 'best_hitID'
+- `bh_evalue`	e-value of best hit
+- `corrected_lca`	corrected LCA: LCA of best hit and query species
+- `taxon_assignment`	final taxonomic assignment: LCA if LCA is not in query's lineage, else the corrected LCA
+- `plot_label`	final label for gene displayed in plot after merging of taxonomic assignments
+
+
 ## GFF source
 The following information is needed in the file containing the rule on how to parse gene and protein information from GFF file:
 - source: 'source' tag in GFF to consider (2nd field)
