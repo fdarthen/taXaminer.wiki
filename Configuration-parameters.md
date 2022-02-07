@@ -8,7 +8,7 @@
 
 ## General options
 - `threads: X/"auto"` 	number of threads to be used by Bowtie2 and DIAMOND
-  - default: 'auto' → auto-detection of all available cores by DIAMOND (Bowtie2 used one thread)
+  - default: 'auto' → auto-detection of all available cores by DIAMOND (Bowtie2 uses one thread)
   - X → X threads are used by DIAMOND and Bowtie2
 
 ## Coverage options
