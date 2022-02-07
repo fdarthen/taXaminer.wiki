@@ -25,8 +25,14 @@
   - default: 'output_path/mapping_sorted_X.bam'
 - `read_paths_X`	path to read file(s) in FASTA format for coverage set X
   - paired-end reads → state paths as comma-separated list in squared brackets
-- `insert_size_X`	 average insert size for paired-end reads (200bp radius will be searched)
-  - default: 200bp
+- `min_insert_X`	 minimum insert size for paired-end reads (size including reads)
+  - default: 0 → 
+- `max_insert_X`	 maximum insert size for paired-end reads (size including reads)
+  - default: 500
+- `read_orientation_X: "fr"/"rf"/"ff"`	 orientation of the read pairs
+  - default: "fr" → read 1 has forward orientation, read 2 is reverse orientated (Illumina)
+  - "rf" → read 1 has reverse orientation, read 2 is forward orientated (PacBio)
+  - "ff" → read 1 and 2 have forward orientation
 
 ## Taxonomic assignment options
 - `compute_tax_assignment: TRUE/FALSE` 	run sequence similarity search with longest representative protein of genes with Diamond
