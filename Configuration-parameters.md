@@ -26,7 +26,7 @@
 - `read_paths_X`	path to read file(s) in FASTA format for coverage set X
   - paired-end reads → state paths as comma-separated list in squared brackets
 - `min_insert_X`	 minimum insert size for paired-end reads (size including reads)
-  - default: 0 → 
+  - default: 0
 - `max_insert_X`	 maximum insert size for paired-end reads (size including reads)
   - default: 500
 - `read_orientation_X: "fr"/"rf"/"ff"`	 orientation of the read pairs
