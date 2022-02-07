@@ -6,6 +6,11 @@
 - `taxon_id`	NCBI taxonomy ID of the query species
 - `database_path`	path to diamond-formatted NCBI NR protein database (set this up according to the instructions in [Installation](https://github.com/fdhubert/MILTS/wiki/Installation))
 
+## General options
+- `threads: X/"auto"` 	number of threads to be used by Bowtie2 and DIAMOND
+  - default: 'auto' → auto-detection of all available cores by DIAMOND (Bowtie2 used one thread)
+  - X → X threads are used by DIAMOND and Bowtie2
+
 ## Coverage options
 
 - `include_coverage: TRUE/FALSE` 	explicitly include coverage information in the analysis or not  
