@@ -44,7 +44,7 @@ The following variables are computed for each gene and the results are written t
   - `g_gcdev_o`	extent to which 'g_gc_cont' deviates from the mean GC content in overall gene set, in units of GC SD over the complete set of genes in this assembly 
 
 ### Taxonomic assignment information
-- `protID`	protein ID / header in FASTA file that was matched to gene ID and corresponding sequence is used for taxonomic assignment
+- `protID`	(protein ID) header in FASTA file that was matched to gene ID and corresponding sequence is used for taxonomic assignment [header is truncated at first whitespace]
 - `lcaID`	NCBI taxon ID of LCA of hits in 10% score range of best hit
 - `lca`	name of taxon corresponding to 'lcaID'
 - `best_hitID`	NCBI taxon ID of best hit
