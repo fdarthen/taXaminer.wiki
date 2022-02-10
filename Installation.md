@@ -6,7 +6,7 @@ To create the anaconda (version 3) environment 'milts' with all dependencies ins
 ./setup_conda.sh
 ```
 
-The script also sets MILTS.sh as executable and downloads taxonomy information from NCBI (taxdmp.tar.gz)
+The script also downloads taxonomy information from NCBI (taxdmp.tar.gz)
 
 ### non-anaconda
 
@@ -16,7 +16,7 @@ The script 'setup.sh' installs Python and R packages into their respective defau
 ./setup.sh
 ```
 
-The script also sets MILTS.sh as executable and downloads taxonomy information from NCBI (taxdmp.tar.gz)
+The script also downloads taxonomy information from NCBI (taxdmp.tar.gz)
 
 ## Database
 
@@ -44,4 +44,3 @@ Detailed list of dependencies that will be installed with the above mentioned se
 * bedtools
 * optional:
    * Bowtie2
-   * gffread (v0.12.1)
