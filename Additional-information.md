@@ -54,6 +54,18 @@ The following variables are computed for each gene and the results are written t
 - `taxon_assignment`	final taxonomic assignment: LCA if LCA is not in query's lineage, else the corrected LCA
 - `plot_label`	final label for gene displayed in plot after merging of taxonomic assignments
 
+## Adding taxonomic assignment to GFF
+To compare the taxonomic assignment of neighbouring genes using for examle a genome viewer, the taxonomic assignment can be added to the list of attributes of the genes in the GFF. For this, either call:
+```
+python add_ta2gff.py -c 'path/to/config.yml'
+```
+or 
+```
+python add_ta2gff.py -g 'path/to/input.gff' -o 'path/to/modified_output.gff' -m 'path/to/MILTS_report/'
+```
+The path stated with the parameter '-m' can either be
+- path to the directory of the MILTS report (as in the example)
+- path to the 'MILTS_report/taxonomic_assignment/gene_table_taxon_assignment.csv' file
 
 ## GFF source
 The following information is needed in the file containing the rule on how to parse gene and protein information from GFF file:
