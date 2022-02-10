@@ -50,6 +50,7 @@ The following variables are computed for each gene and the results are written t
 - `best_hitID`	NCBI taxon ID of best hit
 - `best_hit`	name of taxon corresponding to 'best_hitID'
 - `bh_evalue`	e-value of best hit
+- `bh_pident`	percentage of identical matches between best hit and query protein
 - `corrected_lca`	corrected LCA: LCA of best hit and query species
 - `taxon_assignment`	final taxonomic assignment: LCA if LCA is not in query's lineage, else the corrected LCA
 - `plot_label`	final label for gene displayed in plot after merging of taxonomic assignments
