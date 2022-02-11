@@ -66,7 +66,7 @@ python add_ta2gff.py -g 'path/to/input.gff' -o 'path/to/modified_output.gff' -m 
 ```
 The path stated with the parameter '-m' can either be
 - path to the directory of the MILTS report (as in the example)
-- path to the 'MILTS_report/taxonomic_assignment/gene_table_taxon_assignment.csv' file
+- path to the 'MILTS_report/taxonomic_assignment/gene_table_taxon_assignment.csv' file or the MILTS report directory
 
 ## GFF source
 In MILTS, you can select the source where gene and protein information will be picked from in the GFF. The following information is needed in the file containing the rule on how to parse gene and protein information from GFF file to retrieve the correct sequences and also match gene to protein features:
