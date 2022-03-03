@@ -3,9 +3,9 @@
 - GFF3 file
 - proteins FASTA file (optional)
   - protein sequences for all protein coding genes in your data set
-  - will be extracted within MILTS pipeline using the tool gffread if not provided
+  - will be extracted within taXaminer pipeline using the tool gffread if not provided
 - coverage information (optional, but recommended)
-  - MILTS can run with or without coverage information
+  - taXaminer can run with or without coverage information
   - if you wish to include it, you need one of the following:
     1. per base coverage (PBC) file: tab-separated file with 3 columns (scaffold name, base number and coverage at given position) \
     2. mapping file (BAM format): sorted and indexed \ 
