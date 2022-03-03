@@ -4,7 +4,7 @@
 - `gff_path`	path to GFF file  
 - `output_path`	path to output directory  
 - `taxon_id`	NCBI taxonomy ID of the query species
-- `database_path`	path to diamond-formatted NCBI NR protein database (set this up according to the instructions in [Installation](https://github.com/fdhubert/MILTS/wiki/Installation))
+- `database_path`	path to diamond-formatted NCBI NR protein database (set this up according to the instructions in [Installation](https://github.com/fdhubert/taXaminer/wiki/Installation))
 
 ## General options
 - `threads: X/"auto"` 	number of threads to be used by Bowtie2 and DIAMOND
@@ -88,13 +88,13 @@
   - "default" → information about genes and proteins is retrieved from all gene, mRNA and CDS features
   - "maker" → source type "maker" is used
   - "augustus_masked" →  source type "augustus_masked" is used
-  - \<path\> → create own rule on how to parse gene and protein information from GFF and match gene ID and FASTA header; see [Additional information](https://github.com/fdhubert/MILTS/wiki/Additional-information#gff-source) for details 
+  - \<path\> → create own rule on how to parse gene and protein information from GFF and match gene ID and FASTA header; see [Additional information](https://github.com/fdhubert/taXaminer/wiki/Additional-information#gff-source) for details 
 
 ## PCA options
 - `input_variables` 	variables to be used for the PCA
   - comma-separated list of variables, no spaces, whole list put in quotes ('" "')
   - default: "c_name,c_num_of_genes,c_len,c_genelenm,c_genelensd,g_len,g_lendev_c,g_abspos,g_terminal,c_cov,c_covsd,g_cov,g_covsd,g_covdev_c,c_pearson_r,g_pearson_r_o,g_pearson_r_c"
-  - see [Additional information](https://github.com/fdhubert/MILTS/wiki/Additional-information#pca-variables) for details on options
+  - see [Additional information](https://github.com/fdhubert/taXaminer/wiki/Additional-information#pca-variables) for details on options
 - `perform_parallel_analysis: TRUE/FALSE` 	perform parallel analysis to determine the best number of principal components to be retained (overwrites 'num_pcs')
   - default: FALSE
 - `num_pcs` 	number of principal components to be retained for clustering and plotting (overwritten when 'perform_parallel_analysis' = TRUE)
