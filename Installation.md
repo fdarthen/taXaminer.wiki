@@ -1,6 +1,6 @@
 ### anaconda
 
-To create the anaconda (version 3) environment 'milts' with all dependencies installed run:
+To create the anaconda (version 3) environment 'taxaminer' with all dependencies installed run:
 
 ```
 ./setup_conda.sh
@@ -10,7 +10,7 @@ The script also downloads taxonomy information from NCBI (taxdmp.tar.gz)
 
 ### non-anaconda
 
-The script 'setup.sh' installs Python and R packages into their respective default installation (see [Dependencies](https://github.com/fdhubert/MILTS/wiki/Installation#dependencies) for details on version requirements). Additional tools will be installed into the directory 'path/to/MILTS/tools/'. Run script with:
+The script 'setup.sh' installs Python and R packages into their respective default installation (see [Dependencies](https://github.com/fdhubert/taXaminer/wiki/Installation#dependencies) for details on version requirements). Additional tools will be installed into the directory 'path/to/taXaminer/tools/'. Run script with:
 
 ```
 ./setup.sh
@@ -26,7 +26,7 @@ The script 'setup_db.sh' downloads all required files to create a Diamond format
 ./setup_db.sh
 ```
 
-See the MILTS project page in the Dokuwiki for the location of the current, pre-formatted version of the NCBI-nr protein DB
+See the taXaminer project page in the Dokuwiki for the location of the current, pre-formatted version of the NCBI-nr protein DB
 
 
 ## Dependencies
