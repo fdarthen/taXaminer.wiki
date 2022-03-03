@@ -2,14 +2,14 @@
 
 1. Clone the repository
 ```
-git clone https://github.com/fdhubert/MILTS.git
+git clone https://github.com/fdhubert/taXaminer.git
 ```
-2. Go to the MILTS directory and setup the conda environment 'milts' 
+2. Go to the taXaminer directory and setup the conda environment 'taxaminer' 
 ```
 ./setup_conda.sh
 ```
 ## Running the analysis
-1. Make a copy of the default config file 'config.yml' from the MILTS directory
+1. Make a copy of the default config file 'config.yml' from the taXaminer directory
 2. Adjust the following parameters to your data:
 ```
 fasta_path: "path/to/assembly.fasta" # path to assembly FASTA
@@ -28,9 +28,9 @@ read_paths_1: ["path/to/read_file_1.fa","path/to/read_file_2.fa"] # path to read
 
 * Note: When using multiple coverage sets, duplicate the parameter you need and increase the number in the suffix
 * Adjust the parameter `insert_size_X` if this size varies from the standard Illumina value for your paired end reads  
-4. Run MILTS on slurm using your config file
+4. Run taXaminer on slurm using your config file
 ```
-sbatch path/to/MILTS.slurm path/to/config.yml
+sbatch path/to/taxaminer.slurm path/to/config.yml
 ```
 
-For details on additional options see [Configuration parameters](https://github.com/fdhubert/MILTS/wiki/Configuration-parameters). 
+For details on additional options see [Configuration parameters](https://github.com/fdhubert/taXaminer/wiki/Configuration-parameters). 
