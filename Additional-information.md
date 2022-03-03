@@ -62,14 +62,14 @@ python add_ta2gff.py -c 'path/to/config.yml'
 ```
 or 
 ```
-python add_ta2gff.py -g 'path/to/input.gff' -o 'path/to/modified_output.gff' -m 'path/to/MILTS_report/'
+python add_ta2gff.py -g 'path/to/input.gff' -o 'path/to/modified_output.gff' -m 'path/to/taXaminer_report/'
 ```
 The path stated with the parameter '-m' can either be
-- path to the directory of the MILTS report (as in the example)
-- path to the 'MILTS_report/taxonomic_assignment/gene_table_taxon_assignment.csv' file or the MILTS report directory
+- path to the directory of the taXaminer report (as in the example)
+- path to the 'taXaminer_report/taxonomic_assignment/gene_table_taxon_assignment.csv' file or the taXaminer report directory
 
 ## GFF source
-In MILTS, you can select the source where gene and protein information will be picked from in the GFF. The following information is needed in the file containing the rule on how to parse gene and protein information from GFF file to retrieve the correct sequences and also match gene to protein features:
+In taXaminer, you can select the source where gene and protein information will be picked from in the GFF. The following information is needed in the file containing the rule on how to parse gene and protein information from GFF file to retrieve the correct sequences and also match gene to protein features:
 - source: 'source' tag in GFF to consider (2nd field)
 - gene_tag: tag with which to identify genes (3rd field)
 - fasta_header_type: type of feature where to find the header of the proteins in the FASTA in (3rd field)
