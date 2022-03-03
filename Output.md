@@ -16,7 +16,7 @@ The label in the plots, which represents the query species, is automatically det
 - `density_2d.png|.pdf` 	Like 2D scatterplot, but taxonomic group of query species is represented as 2d density 
 - `gene_table_taxon_assignment.csv` 	raw_gene_table with PCA coordinates for each gene and their taxonomic assignment appended
   - this is a tabular representation of all information that is displayed in the 3D plot
-  - see [Additional information](https://github.com/fdhubert/MILTS/wiki/Additional-information#pca-variables) for details on the contained information
+  - see [Additional information](https://github.com/fdhubert/taXaminer/wiki/Additional-information#pca-variables) for details on the contained information
 
 # PCA_and_clustering
 - `variables_excluded_from_PCA_and_clustering.txt` 	Lists all variables that were excluded from PCS analysis due to containing more than 30% NaN values
@@ -40,6 +40,6 @@ In addition to the PCA results, the script will output one directory for each cl
 
 For each of these runs, the following files will be output:
 - `*.png|pdf` Genes plotted in the new coordinate system defined by the first two principal components. Colours indicating to which cluster the genes are assigned.
-- `*.MILTS.csv` A table holding, for each gene, the raw_gene_table variables, together with additional columns, providing its new coordinates and another column, holding its cluster assignment. This is the MILTS report that should be provided with each annotated assembly.
+- `*.taXaminer.csv` A table holding, for each gene, the raw_gene_table variables, together with additional columns, providing its new coordinates and another column, holding its cluster assignment. This is the taXaminer report that should be provided with each annotated assembly.
 
-The directory genes_by_cluster will, for each run, hold as many files as there are clusters. Each file lists the names of all genes that have been assigned to this cluster. There is an option to incorporate <clustering>.milts.csv into the original GFF file to create annotations.with_milts. \<my_clustering\>.gff which holds both annotation data and the MILTS report (see sections Additional Scripts).
+The directory genes_by_cluster will, for each run, hold as many files as there are clusters. Each file lists the names of all genes that have been assigned to this cluster. There is an option to incorporate <clustering>.taXaminer.csv into the original GFF file to create annotations.with_taXaminer.\<my_clustering\>.gff which holds both annotation data and the taXaminer report (see sections Additional Scripts).
